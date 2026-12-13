@@ -1,3 +1,14 @@
+// Lantern Tide — a complete dusk fishing game built for make.fun's
+// "Make the best fishing game" bounty. You fish from a lantern-lit dock at
+// twilight: cast the line, watch the bobber, hook the strike, and reel each
+// fish in against its own fight pattern before it shakes free. Every catch
+// fills the journal, and rarer species only bite as the light fades.
+// The playable game lives in game/ as plain static files (index.html plus
+// ES modules, no library, no network); this entrypoint stages game/ and
+// screenshots/ into /output and writes the dossier the judge reads.
+// Controls are mouse or touch: hold to charge the cast, release to throw,
+// click on the strike to set the hook, then keep tension in the safe band
+// while reeling so the line neither slackens nor snaps.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
